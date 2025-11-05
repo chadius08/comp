@@ -1,0 +1,15 @@
+{
+  "name": "axislocal-ad-transparency-noapis",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node ad-transparency-api/server.js",
+    "start": "NODE_ENV=production node ad-transparency-api/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "playwright": "^1.48.2"
+  }
+}
